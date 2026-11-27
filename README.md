@@ -1,7 +1,7 @@
 # Olá, eu sou **Vinicius** 👋
 
 ## Sobre mim
-Desenvolvedor(a) apaixonado(a) por tecnologia com foco em **backend, automação e desenvolvimento de soluções práticas**. Graduando em Ciência da Computação, sempre em busca de aprender novas tecnologias e aplicar boas práticas de engenharia de software.
+Desenvolvedor apaixonado por tecnologia com foco em **backend, automação e desenvolvimento de soluções práticas**. Graduando em Ciência da Computação, sempre em busca de aprender novas tecnologias e aplicar boas práticas de engenharia de software.
 
 **Localização:** Belo Horizonte, Minas Gerais
 **Disponível para:** Freelance, trabalho remoto, oportunidades de colaboração em projetos open source.

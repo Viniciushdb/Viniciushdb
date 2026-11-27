@@ -1,13 +1,13 @@
 # Olá, eu sou **Vinicius** 👋
 
 ## Sobre mim
-Desenvolvedor apaixonado por tecnologia com foco em **backend, automação e desenvolvimento de soluções práticas**. Graduando em Ciência da Computação, sempre em busca de aprender novas tecnologias e aplicar boas práticas de engenharia de software.
+Profissional com experiência em saúde e administração e interesse em programação. Uno visão estratégica e análise para desenvolver soluções práticas e otimizar processos. Tenho aplicado esse olhar em projetos de software e sigo aprendendo novas tecnologias e boas práticas de desenvolvimento.
 
 **Localização:** Belo Horizonte, Minas Gerais
+
 **Disponível para:** Freelance, trabalho remoto, oportunidades de colaboração em projetos open source.
 
 ## 🛠️ Habilidades & Tecnologias
-
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000)
@@ -19,9 +19,7 @@ Desenvolvedor apaixonado por tecnologia com foco em **backend, automação e des
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
 
-
 ## 🔗 Conecte-se comigo
-
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?logo=instagram&logoColor=white)](https://instagram.com/vinicius_hdb)
 [![WhatsApp](https://img.shields.io/badge/-WhatsApp-25D366?logo=whatsapp&logoColor=white)](https://wa.me/5531999903382)
